@@ -18,10 +18,8 @@
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "dependencies": {
-    "electron": "^42.0.1"
-  },
   "devDependencies": {
+    "electron": "^42.0.1",
     "electron-builder": "^24.13.3"
   },
   "build": {
@@ -29,6 +27,9 @@
     "productName": "番茄钟",
     "directories": {
       "output": "dist"
+    },
+    "win": {
+      "target": "dir"
     }
   }
 }
