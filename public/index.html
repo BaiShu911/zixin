@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>番茄钟</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>番茄钟</h1>
+
+        <div class="timer-display">
+            <div id="time" class="time">25:00</div>
+            <div id="status" class="status">准备开始</div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn start">开始</button>
+            <button id="pauseBtn" class="btn pause" disabled>暂停</button>
+            <button id="resetBtn" class="btn reset">重置</button>
+        </div>
+
+        <div class="settings">
+            <button id="settingsBtn" class="btn settings">设置</button>
+        </div>
+
+        <div id="settingsPanel" class="settings-panel hidden">
+            <h3>设置</h3>
+            <div class="setting-item">
+                <label>工作时间（分钟）：</label>
+                <input type="number" id="workMinutes" value="25" min="1" max="60">
+            </div>
+            <div class="setting-item">
+                <label>短休息时间（分钟）：</label>
+                <input type="number" id="shortBreakMinutes" value="5" min="1" max="30">
+            </div>
+            <div class="setting-item">
+                <label>长休息时间（分钟）：</label>
+                <input type="number" id="longBreakMinutes" value="15" min="1" max="60">
+            </div>
+            <div class="setting-item">
+                <label>每几个番茄钟后长休息：</label>
+                <input type="number" id="pomodorosBeforeLongBreak" value="4" min="1" max="10">
+            </div>
+            <div class="settings-buttons">
+                <button id="saveSettings" class="btn save">保存</button>
+                <button id="cancelSettings" class="btn cancel">取消</button>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">今日完成：</span>
+                <span id="completedToday" class="stat-value">0</span>
+                <span class="stat-label">个番茄钟</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="../src/renderer.js"></script>
+</body>
+</html>
